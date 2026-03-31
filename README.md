@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-# Hi there 👋, I'm [Your Name]
+# Hi there 👋, I'm akshay
 
 Welcome to my GitHub profile!
 
